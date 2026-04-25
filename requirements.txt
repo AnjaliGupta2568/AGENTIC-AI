@@ -1,0 +1,21 @@
+# Core framework
+phidata>=2.7.0
+
+# LLM providers (install only the ones you need)
+groq                    # For Groq-powered agents (1–6, 10)
+openai                  # For OpenAI-powered agents (7, 9, openai_agents)
+google-generativeai     # For Gemini-powered agents (8, notebook)
+
+# Tools used by agents
+yfinance                # Stock data (2, 3, openai_agents)
+duckduckgo-search       # Web search / news (4–10)
+
+# Streamlit UI (required for apps 2, 5, 9, 11)
+streamlit
+
+# LangChain stack (required for 11_ollama only)
+langchain
+langchain-community
+
+# Utilities
+python-dotenv           # Load API keys from .env
